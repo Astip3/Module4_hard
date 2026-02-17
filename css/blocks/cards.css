@@ -1,0 +1,20 @@
+.cards {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.cards--grid-two {
+    margin: 0 0 32px;
+}
+
+.cards--grid-two .cards__item {
+    width: calc(50% - 16px);
+}
+
+.cards--grid-four .cards__item {
+    width: calc(100% / 4 - ((32px * 3) / 4));
+}

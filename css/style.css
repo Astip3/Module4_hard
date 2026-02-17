@@ -8,5 +8,6 @@
 @import "blocks/header.css";
 @import "blocks/breadcrumbs.css";
 @import "blocks/page-content.css";
-@import "blocks/banners.css";
+@import "blocks/credit-card.css";
+@import "blocks/cards.css";
 @import "blocks/footer.css";
